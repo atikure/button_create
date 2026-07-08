@@ -11,57 +11,57 @@ class _GridviweScreenState extends State<GridviweScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Grid View"),centerTitle: true,),
+      appBar: AppBar(title: Text("Grid View"),centerTitle: true,backgroundColor:Colors.yellow,),
       body: GridView(gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3,
-      mainAxisSpacing: 5,
-      crossAxisSpacing: 5,
+      mainAxisSpacing: 10,
+      crossAxisSpacing:10,
       childAspectRatio: 9/9),
-        padding: EdgeInsets.all(10),
+        padding: EdgeInsets.all(20),
         children: [
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.blue,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.purpleAccent,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.green,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.amberAccent,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.cyanAccent,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.pink,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.red,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.deepPurpleAccent,
           ),
           Container(
             height: 50,
             width: 50,
-            color: Colors.black,
+            color: Colors.cyan,
           ),
         ],
       ),
